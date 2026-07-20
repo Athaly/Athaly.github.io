@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio de Valentino Loza, DevOps Engineer y Linux Systems Administrator." />
+    <title>Valentino Loza | DevOps Engineer</title>
+    <style>
+      :root { --bg:#0b1020; --surface:#121a30; --line:#263150; --text:#eef3ff; --muted:#a6b3d1; --accent:#8b5cf6; --cyan:#22d3ee; }
+      * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+      body { margin:0; color:var(--text); background:radial-gradient(circle at 80% -5%,#2a1c56 0,transparent 28rem),var(--bg); font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+      a { color:inherit; text-decoration:none; } .wrap { width:min(1100px,calc(100% - 40px)); margin:auto; }
+      nav { display:flex; align-items:center; justify-content:space-between; padding:24px 0; } .brand { font-weight:800; letter-spacing:.03em; } .brand span { color:var(--cyan); }
+      .navlinks { display:flex; gap:22px; color:var(--muted); font-size:.94rem; } .navlinks a:hover { color:var(--text); }
+      .hero { min-height:590px; display:grid; grid-template-columns:1.4fr .8fr; align-items:center; gap:48px; padding:65px 0 90px; }
+      .eyebrow { color:var(--cyan); font-size:.85rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+      h1 { max-width:750px; margin:14px 0 20px; font-size:clamp(2.7rem,6vw,5.4rem); line-height:1.03; letter-spacing:-.055em; } h1 em { color:#a78bfa; font-style:normal; }
+      .intro { max-width:670px; color:var(--muted); font-size:1.15rem; } .buttons { display:flex; flex-wrap:wrap; gap:13px; margin-top:31px; }
+      .button { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:8px; padding:11px 17px; font-weight:700; } .button.primary { border-color:var(--accent); background:var(--accent); } .button:hover { transform:translateY(-2px); transition:.2s; }
+      .terminal { border:1px solid var(--line); border-radius:14px; background:linear-gradient(140deg,#172142,#10172c); overflow:hidden; box-shadow:0 25px 70px #0004; } .bar { display:flex; gap:7px; padding:13px 16px; border-bottom:1px solid var(--line); } .dot { width:10px; height:10px; border-radius:50%; background:#f87171; } .dot:nth-child(2){background:#fbbf24}.dot:nth-child(3){background:#34d399}.code { padding:24px; font:14px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace; color:#c7d2fe; } .code b { color:#67e8f9; font-weight:500; } .code i { color:#94a3b8; font-style:normal; }
+      section { padding:82px 0; border-top:1px solid #202a45; } h2 { margin:0 0 10px; font-size:2rem; letter-spacing:-.035em; } .lead { margin:0 0 34px; color:var(--muted); }
+      .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; } .card { display:flex; flex-direction:column; min-height:250px; padding:24px; border:1px solid var(--line); border-radius:12px; background:linear-gradient(145deg,#131d38,#0f162b); } .card:hover { border-color:#7456c7; transform:translateY(-4px); transition:.2s; }
+      .label { color:var(--cyan); font-size:.78rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; } .card h3 { margin:10px 0 8px; font-size:1.23rem; } .card p { margin:0; color:var(--muted); font-size:.94rem; } .card a { margin-top:auto; padding-top:20px; color:#c4b5fd; font-weight:700; font-size:.92rem; }
+      .skills { display:flex; flex-wrap:wrap; gap:10px; } .skill { border:1px solid var(--line); border-radius:999px; padding:8px 13px; color:#cbd5e1; background:#121a30; font-size:.9rem; }
+      .about { display:grid; grid-template-columns:1fr 1fr; gap:60px; } .about p { color:var(--muted); font-size:1.05rem; } .contact { text-align:center; padding:100px 0; } .contact p { color:var(--muted); margin:0 auto 26px; max-width:550px; } footer { padding:25px 0 40px; color:#74809c; text-align:center; font-size:.88rem; }
+      @media (max-width:760px) { .navlinks{display:none}.hero,.about{grid-template-columns:1fr;gap:30px}.hero{padding-top:40px;min-height:auto}.grid{grid-template-columns:1fr}.terminal{max-width:480px}.wrap{width:min(100% - 32px,1100px)}section{padding:65px 0;} }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <nav aria-label="Navegación principal"><a class="brand" href="#inicio">V<span>L</span>.</a><div class="navlinks"><a href="#proyectos">Proyectos</a><a href="#skills">Stack</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div></nav>
+      <main id="inicio">
+        <section class="hero">
+          <div><div class="eyebrow">DevOps Engineer · Linux SysAdmin</div><h1>Construyo infraestructura <em>segura</em> y automatizada.</h1><p class="intro">Soy Valentino Loza. Trabajo con Linux, automatización y prácticas DevOps para convertir sistemas complejos en plataformas confiables, reproducibles y listas para producción.</p><div class="buttons"><a class="button primary" href="#proyectos">Ver proyectos ↓</a><a class="button" href="https://www.linkedin.com/in/valentinoloza/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="button" href="https://github.com/Athaly" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+          <aside class="terminal" aria-label="Perfil técnico"><div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div><div class="code"><i>$ whoami</i><br><b>valentino-loza</b><br><br><i>$ focus</i><br>devops · linux · automation<br><br><i>$ principles</i><br>security first<br>infrastructure as code<br>continuous improvement<br><br><i>$ status</i><br><b>● building reliable systems</b></div></aside>
+        </section>
+        <section id="proyectos"><div class="eyebrow">Trabajo seleccionado</div><h2>Proyectos</h2><p class="lead">Automatización, seguridad y tooling para entornos Linux.</p><div class="grid">
+          <article class="card"><div class="label">Ansible · Seguridad</div><h3>Server Hardening</h3><p>Rol reutilizable de Ansible para endurecer servidores RHEL, AlmaLinux y Rocky Linux: SSH, firewall, paquetes y compatibilidad con contenedores.</p><a href="https://github.com/Athaly/ansible-hardening" target="_blank" rel="noreferrer">Ver repositorio →</a></article>
+          <article class="card"><div class="label">Linux · Shell</div><h3>MyArch</h3><p>Instalador automatizado para un entorno Arch Linux personalizado con i3wm, Alacritty, Rofi, Polybar y dotfiles reproducibles.</p><a href="https://github.com/Athaly/myarch" target="_blank" rel="noreferrer">Ver repositorio →</a></article>
+          <article class="card"><div class="label">Python · Automatización</div><h3>Telegram Raffle Bot</h3><p>Bot de Telegram desarrollado en Python para automatizar la organización y selección de sorteos.</p><a href="https://github.com/Athaly/telegram-raffle-bot" target="_blank" rel="noreferrer">Ver repositorio →</a></article>
+        </div></section>
+        <section id="skills"><div class="eyebrow">Herramientas</div><h2>Stack técnico</h2><p class="lead">Tecnologías que uso para administrar, automatizar y proteger infraestructura.</p><div class="skills"><span class="skill">Linux</span><span class="skill">Ansible</span><span class="skill">Docker</span><span class="skill">GitHub Actions</span><span class="skill">Bash</span><span class="skill">Python</span><span class="skill">Git</span><span class="skill">SSH</span><span class="skill">Firewalld</span><span class="skill">Networking</span><span class="skill">Infrastructure as Code</span><span class="skill">CI/CD</span></div></section>
+        <section id="sobre-mi"><div class="about"><div><div class="eyebrow">Sobre mí</div><h2>Operación con mentalidad de ingeniería.</h2></div><div><p>Me interesa diseñar sistemas que sean simples de operar, seguros por defecto y fáciles de reproducir. Desde el hardening de servidores hasta la automatización de despliegues, busco eliminar trabajo manual y mejorar la confiabilidad.</p><p>Explorá mis repositorios para ver implementaciones concretas y proyectos personales.</p></div></div></section>
+        <section id="contacto" class="contact"><div class="eyebrow">Contacto</div><h2>¿Hablamos?</h2><p>Estoy disponible para conversar sobre roles DevOps, administración de sistemas Linux y proyectos de automatización.</p><a class="button primary" href="https://www.linkedin.com/in/valentinoloza/" target="_blank" rel="noreferrer">Contactar por LinkedIn ↗</a></section>
+      </main>
+      <footer>© 2026 Valentino Loza · <a href="https://github.com/Athaly">@Athaly</a></footer>
+    </div>
+  </body>
+</html>
